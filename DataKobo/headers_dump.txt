@@ -1,0 +1,174 @@
+0: start
+1: end
+2: Hola. Te damos la bienvenida a la Consulta con la Ciudadanía para el Diseño Participativo de Espacios Públicos en el municipio de Atotonilco de Tula.
+3: 1. ¿Cuál es tu edad?
+4: 2. ¿Cuál es tu sexo?
+5: 3. ¿Cuál es tu ocupación?
+6: Especifique:
+7: 4. ¿Conoces el predio dónde se ubicará la nueva unidad deportiva de Atotonilco de Tula?
+8: **¿Sabías que la nueva Unidad Deportiva de Atotonilco de Tula se proyecta en un predio con historia obrera y deportiva?   En el terreno conocido como “La Sección 30”, ubicado en el Barrio de Boxfi fue adquirido por el actual Gobierno Municipal a la Cooperativa 11 de Abril, integrada por 452 extrabajadores de la extinta cementera Tolteca, para que el municipio impulse este nuevo espacio deportivo.**
+9: 5. ¿Practicas algún deporte o actividad física actualmente?
+10: 6. ¿Qué deportes o actividades físicas practicas?
+11: 6. ¿Qué deportes o actividades físicas practicas?,Caminar/trotar
+12: 6. ¿Qué deportes o actividades físicas practicas?,Gimnasio al aire libre
+13: 6. ¿Qué deportes o actividades físicas practicas?,Fútbol 
+14: 6. ¿Qué deportes o actividades físicas practicas?,Básquetbol
+15: 6. ¿Qué deportes o actividades físicas practicas?,Voleibol
+16: 6. ¿Qué deportes o actividades físicas practicas?,Atletismo
+17: 6. ¿Qué deportes o actividades físicas practicas?,Ciclismo
+18: 6. ¿Qué deportes o actividades físicas practicas?,Aerobics / Zumba /Baile
+19: 6. ¿Qué deportes o actividades físicas practicas?,Skateboarding
+20: 6. ¿Qué deportes o actividades físicas practicas?,Yoga
+21: 6. ¿Qué deportes o actividades físicas practicas?,Otro
+22: 6. ¿Qué deportes o actividades físicas practicas?,Tenis
+23: Especifique
+24: 7. ¿Con qué frecuencia practicas estas actividades?
+25: 8. ¿Qué horario te resulta más conveniente?
+26: 9. ¿Con quién sueles practicar o asistir?
+27: 10. ¿Cuál es tu medio principal de transporte para llegar a la Unidad Deportiva?
+28: Especifique:
+29: 11.¿Con qué frecuencia participas en actividades como festivales, funciones de teatro, exposiciones, conciertos o eventos deportivos, entre otras?
+30: 12. ¿Qué tipo de eventos te gustaría ver?
+31: 12. ¿Qué tipo de eventos te gustaría ver?,Festivales / eventos locales
+32: 12. ¿Qué tipo de eventos te gustaría ver?,Obras de teatro
+33: 12. ¿Qué tipo de eventos te gustaría ver?,Conciertos
+34: 12. ¿Qué tipo de eventos te gustaría ver?,Exposiciones de arte
+35: 12. ¿Qué tipo de eventos te gustaría ver?,Exhibiciones de danza
+36: 12. ¿Qué tipo de eventos te gustaría ver?,Otro
+37: 12. ¿Qué tipo de eventos te gustaría ver?,Torneos deportivos (fútbol, basquetbol, ajedrez, etc.)
+38: Especifique: 
+39: 13. ¿Qué aspectos del entorno o alrededores de la Unidad Deportiva consideras que debemos fortalecer?
+40: 13. ¿Qué aspectos del entorno o alrededores de la Unidad Deportiva consideras que debemos fortalecer?,Seguridad (vigilancia, rondines, prevención, alumbrado público)
+41: 13. ¿Qué aspectos del entorno o alrededores de la Unidad Deportiva consideras que debemos fortalecer?,Alumbrado público
+42: 13. ¿Qué aspectos del entorno o alrededores de la Unidad Deportiva consideras que debemos fortalecer?,Limpieza y mantenimiento del entorno (basura, maleza)
+43: 13. ¿Qué aspectos del entorno o alrededores de la Unidad Deportiva consideras que debemos fortalecer?,Accesibilidad y movilidad peatonal (banquetas, rampas, cruces seguros)
+44: 13. ¿Qué aspectos del entorno o alrededores de la Unidad Deportiva consideras que debemos fortalecer?,Transporte público y paradas cercanas
+45: 13. ¿Qué aspectos del entorno o alrededores de la Unidad Deportiva consideras que debemos fortalecer?,Espacios de convivencia alrededor (bancas, sombra)
+46: 13. ¿Qué aspectos del entorno o alrededores de la Unidad Deportiva consideras que debemos fortalecer?,Otro
+47: Especifique
+48: 14. ¿Te gustaría dejar tus datos de contacto?
+49: Nombre Completo
+50: Teléfono:
+51: Correro electrónico:
+52:  ### ¡Gracias por tu tiempo!
+53: Hola. Bienvenido(a) a la Consulta Ciudadana para el Diseño Participativo de Espacios Públicos en el municipio de Atotonilco de Tula.
+54: Hola. Bienvenido(a) a la Consulta Ciudadana para el Diseño Participativo de Espacios Públicos en Atotonilco de Tula.
+55: Hola Bienvenido (a) a la Consulta con la Ciudadania para el Diseño Participativo de Espacios Públicos en Atotonilco de Tula.Encuesta ciudadana
+56: 3. ¿Actualmente realizas algún deporte o actividad física?
+57: 4. ¿Conoces la Unidad Deportiva de Atotonilco de Tula?
+58: 4. ¿Conoces la unidad deportiva de Atotonilco de Tula?
+59: 4. ¿Visitarías la unidad deportiva de Atotonilco de Tula?
+60: 5. ¿Con qué frecuencia realizas esta actividad física?
+61: ¿Sabías que la nueva Unidad Deportiva de Atotonilco de Tula se proyecta en un predio con historia obrera y deportiva?   El terreno conocido como “La Sección 30”, ubicado en el Barrio de Boxfi fue facilitado por la Cooperativa 11 de Abril, integrada por 452 extrabajadores de la extinta cementera La Tolteca, para que el municipio impulse este nuevo espacio deportivo, en conjunto con el proyecto del mercado municipal.
+62: ¿Sabías que la nueva Unidad Deportiva de Atotonilco de Tula se proyecta en un predio con historia obrera y deportiva?   
+63: 5. ¿Practicas algún deporte o actividad física actualmente ?
+64: 6. ¿En qué horario te resulta más conveniente?
+65: 5. ¿Practicas algún deporte o actividad física actualmente?
+66: El terreno conocido como “La Sección 30”, ubicado en el Barrio de Boxfi fue facilitado por la Cooperativa 11 de Abril, integrada por 452 extrabajadores de la extinta cementera La Tolteca, para que el municipio impulse este nuevo espacio deportivo, en conjunto con el proyecto del mercado municipal.
+67: especifique:
+68: 6. ¿Con qué frecuencia practicas estas actividades?
+69: 7. ¿Con qué frecuencia?
+70: 7. ¿Qué horario te resulta más conveniente?
+71: 9. ¿Cuánto tiempo estás dispuesto(a) a trasladarte para usar la Unidad Deportiva?
+72: 10. ¿Cuál es tu medio principal de transporte para llegar a la unidad deportiva?
+73: 10. ¿Cuál es tu medio principal de transporte para llegar a la unidad deportiva?,Caminando
+74: 10. ¿Cuál es tu medio principal de transporte para llegar a la unidad deportiva?,Bicicleta
+75: 10. ¿Cuál es tu medio principal de transporte para llegar a la unidad deportiva?,Transporte público
+76: 10. ¿Cuál es tu medio principal de transporte para llegar a la unidad deportiva?,Vehículo particular
+77: 10. ¿Cuál es tu medio principal de transporte para llegar a la unidad deportiva?,Moto
+78: 10. ¿Cuál es tu medio principal de transporte para llegar a la unidad deportiva?,Taxi/Plataforma
+79: 10. ¿Cuál es tu medio principal de transporte para llegar a la unidad deportiva?,Otro:
+80: 10. Si no realizas actividad física con regularidad, ¿cuál es la principal razón?
+81: 10. Si no realizas actividad física con regularidad, ¿cuál es la principal razón?,Falta de tiempo
+82: 10. Si no realizas actividad física con regularidad, ¿cuál es la principal razón?,Falta de espacios cercanos
+83: 10. Si no realizas actividad física con regularidad, ¿cuál es la principal razón?,Inseguridad
+84: 10. Si no realizas actividad física con regularidad, ¿cuál es la principal razón?,Costos
+85: 10. Si no realizas actividad física con regularidad, ¿cuál es la principal razón?,Falta de motivación
+86: 10. Si no realizas actividad física con regularidad, ¿cuál es la principal razón?,Salud
+87: 10. Si no realizas actividad física con regularidad, ¿cuál es la principal razón?,Cuidado de personas
+88: 10. Si no realizas actividad física con regularidad, ¿cuál es la principal razón?,No hay actividades para mi edad
+89: 10. Si no realizas actividad física con regularidad, ¿cuál es la principal razón?,Otro:
+90: especifique:
+91: 10.¿Con qué frecuencia participas en actividades como festivales, funciones de teatro, exposiciones, conciertos o eventos deportivos, entre otras?
+92: 11. ¿Con qué frecuencia participas en actividades culturales (festivales, teatro, exposiciones, conciertos, etc.)?
+93: 11. ¿Qué tan importante consideras contar con una Unidad Deportiva en tu municipio? (escala 1–5)
+94: 12. ¿Qué tan satisfecho(a) estás con los espacios deportivos actuales de tu zona? (escala 1–5)
+95: 13. ¿Cuáles son los principales problemas que has visto en espacios deportivos? (selección múltiple)
+96: 13. ¿Cuáles son los principales problemas que has visto en espacios deportivos? (selección múltiple),Falta de mantenimiento
+97: 13. ¿Cuáles son los principales problemas que has visto en espacios deportivos? (selección múltiple),Falta de iluminación
+98: 13. ¿Cuáles son los principales problemas que has visto en espacios deportivos? (selección múltiple),Inseguridad
+99: 13. ¿Cuáles son los principales problemas que has visto en espacios deportivos? (selección múltiple),Falta de sanitarios
+100: 13. ¿Cuáles son los principales problemas que has visto en espacios deportivos? (selección múltiple),Falta de agua
+101: 13. ¿Cuáles son los principales problemas que has visto en espacios deportivos? (selección múltiple),Equipamiento insuficiente
+102: 13. ¿Cuáles son los principales problemas que has visto en espacios deportivos? (selección múltiple),Canchas dañadas
+103: 13. ¿Cuáles son los principales problemas que has visto en espacios deportivos? (selección múltiple),Basura
+104: 13. ¿Cuáles son los principales problemas que has visto en espacios deportivos? (selección múltiple),Falta de accesibilidad
+105: 13. ¿Cuáles son los principales problemas que has visto en espacios deportivos? (selección múltiple),Falta de actividades organizadas
+106: 13. ¿Cuáles son los principales problemas que has visto en espacios deportivos? (selección múltiple),Otro:
+107: 12. Al día de hoy, ¿qué espacios de la Unidad Deportiva consideras que podrían recuperarse o mejorarse?
+108: 12. Al día de hoy, ¿qué espacios de la Unidad Deportiva consideras que podrían recuperarse o mejorarse?,Canchas deportivas (fútbol soccer, básquetbol, beisbol, etc.)
+109: 12. Al día de hoy, ¿qué espacios de la Unidad Deportiva consideras que podrían recuperarse o mejorarse?,Gradas
+110: 12. Al día de hoy, ¿qué espacios de la Unidad Deportiva consideras que podrían recuperarse o mejorarse?,Alumbrado
+111: 12. Al día de hoy, ¿qué espacios de la Unidad Deportiva consideras que podrían recuperarse o mejorarse?,Baños
+112: 12. Al día de hoy, ¿qué espacios de la Unidad Deportiva consideras que podrían recuperarse o mejorarse?,Áreas verdes y jardineras
+113: 12. Al día de hoy, ¿qué espacios de la Unidad Deportiva consideras que podrían recuperarse o mejorarse?,Otro
+114: 13. ¿Cómo te imaginas la unidad deportiva?
+115: 14. ¿Qué te gustaría ver en la unidad deportiva?
+116: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple)
+117: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Cancha futbol
+118: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Cancha basquet
+119: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Área infantil
+120: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Pista para correr
+121: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Gimnasio al aire libre
+122: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Área verde
+123: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Zona de calistenia
+124: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Salón de usos múltiples
+125: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Área recreativa comunitaria
+126: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Sanitarios
+127: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Vestidores
+128: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Bebederos
+129: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Gradas
+130: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Estacionamiento
+131: 14. ¿Qué espacios o áreas debería incluir la Unidad Deportiva? (selección múltiple),Otro:
+132: 17. Datos de contacto (si respondiste Sí)
+133: 17. Datos de contacto (si respondiste Sí),Nombre
+134: 17. Datos de contacto (si respondiste Sí),Teléfono celular
+135: 17. Datos de contacto (si respondiste Sí),Correo
+136: 16. ¿Te gustaría dejar tus datos de contacto para recibir información?
+137: 15. Si solo se pudieran hacer 3 mejoras primero, ¿cuáles elegirías? (máx. 3)
+138: 15. Si solo se pudieran hacer 3 mejoras primero, ¿cuáles elegirías? (máx. 3),Iluminación
+139: 15. Si solo se pudieran hacer 3 mejoras primero, ¿cuáles elegirías? (máx. 3),Seguridad
+140: 15. Si solo se pudieran hacer 3 mejoras primero, ¿cuáles elegirías? (máx. 3),Sanitarios
+141: 15. Si solo se pudieran hacer 3 mejoras primero, ¿cuáles elegirías? (máx. 3),Canchas
+142: 15. Si solo se pudieran hacer 3 mejoras primero, ¿cuáles elegirías? (máx. 3),Área infantil
+143: 15. Si solo se pudieran hacer 3 mejoras primero, ¿cuáles elegirías? (máx. 3),Equipamiento
+144: 15. Si solo se pudieran hacer 3 mejoras primero, ¿cuáles elegirías? (máx. 3),Accesibilidad
+145: 15. Si solo se pudieran hacer 3 mejoras primero, ¿cuáles elegirías? (máx. 3),Limpieza
+146: 15. Si solo se pudieran hacer 3 mejoras primero, ¿cuáles elegirías? (máx. 3),Actividades con instructor (a)
+147: 15. Si solo se pudieran hacer 3 mejoras primero, ¿cuáles elegirías? (máx. 3),Otro:
+148: Especifique
+149: Telefono:
+150: Especifique:
+151: <center>¡Gracias por tu tiempo!</center>
+152: # <center> ¡Gracias por tu tiempo! </center>
+153: <center><font size="4"><b>¡Gracias por tu tiempo!</b></font></center>
+154: <div style="text-align: center;"><b>¡Gracias por tu tiempo!</b></div>
+155: <center><b>¡Gracias por tu tiempo!</b></center>
+156: <p style="text-align: center; font-weight: bold; font-size: 1.2em;">¡Gracias por tu tiempo!</p>
+157: html <center><b>¡Gracias por tu tiempo!</b></center>
+158: ¡Muchas gracias por tu tiempo!
+159: <center><b>¡Muchas gracias por tu tiempo!</b></center> 
+160: Correro electronico:
+161:  ## ¡Gracias por tu tiempo!
+162: "note" ## ¡Gracias por tu tiempo!
+163: _id
+164: _uuid
+165: _submission_time
+166: _validation_status
+167: _notes
+168: _status
+169: _submitted_by
+170: __version__
+171: _tags
+172: meta/rootUuid
+173: _index

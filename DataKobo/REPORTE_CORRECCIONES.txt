@@ -1,0 +1,36 @@
+======================================================================
+REPORTE DE CORRECCIONES
+Fecha: 2026-03-05 15:35:55
+======================================================================
+
+Fila 650 (índice 649): Versión=vT8qtzdAnATSyaBoqGftQZ, se movieron campos
+Fila 1700 (índice 1699): Versión=vT8qtzdAnATSyaBoqGftQZ, se movieron campos
+
+======================================================================
+RESUMEN DE ESTADÍSTICAS
+======================================================================
+Total de registros procesados: 1937
+Registros con correcciones: 2
+Total de campos movidos: 24
+
+Registros por versión del formulario:
+  vwx9TfMZRRjsagKtAAhqpf: 1396 registros
+  vnZJLsYwDZRYR4EQMjTQK5: 216 registros
+  vjApnUgkYNcwbEFZeDXmAB: 208 registros
+  vEQRw9LQhfqJ2vnCUqJhXo: 110 registros
+  vbHW8CB8sGRgeztrZ4Qe7z: 5 registros
+  vT8qtzdAnATSyaBoqGftQZ: 2 registros
+
+Preguntas más afectadas por correcciones:
+  4. ¿Conoces el predio/unidad deportiva?: 2 campos movidos
+  Nota informativa (Sección 30): 2 campos movidos
+  7. ¿Con qué frecuencia practicas estas actividades?: 2 campos movidos
+  8. ¿Qué horario te resulta más conveniente?: 2 campos movidos
+  11. ¿Con qué frecuencia participas en actividades culturales?: 2 campos movidos
+  12C. Espacios a recuperar (texto): 2 campos movidos
+  12C. Espacios - Canchas deportivas: 2 campos movidos
+  12C. Espacios - Gradas: 2 campos movidos
+  12C. Espacios - Alumbrado: 2 campos movidos
+  12C. Espacios - Baños: 2 campos movidos
+  12C. Espacios - Áreas verdes y jardineras: 2 campos movidos
+  12C. Espacios - Otro: 2 campos movidos
